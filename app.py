@@ -121,12 +121,12 @@ def overlay_image(pil_img, points):
 
 with st.sidebar:
     st.header("변환 설정")
-    threshold = st.slider("종이 밝기 임계값", 80, 255, 165)
-    open_size = st.slider("작은 잡음 제거 Open 커널", 0, 21, 5, step=2)
-    close_size = st.slider("종이 내부 구멍/격자 제거 Close 커널", 0, 51, 21, step=2)
-    simplify_eps = st.slider("외곽 단순화 정도(px)", 0.0, 10.0, 1.0, 0.1)
+    threshold = st.slider("종이 밝기 임계값", 80, 255, 196)
+    open_size = st.slider("작은 잡음 제거 Open 커널", 0, 21, 16, step=2)
+    close_size = st.slider("종이 내부 구멍/격자 제거 Close 커널", 0, 51, 38, step=2)
+    simplify_eps = st.slider("외곽 단순화 정도(px)", 0.0, 10.0, 4.9, 0.1)
     smooth_window = st.slider("곡선 부드럽게 처리", 1, 31, 1, step=2)
-    sample_step = st.slider("DXF 점 간격(px)", 1.0, 20.0, 4.0, 0.5)
+    sample_step = st.slider("DXF 점 간격(px)", 1.0, 20.0, 1.0, 0.5)
 
     st.divider()
     st.subheader("스케일")
